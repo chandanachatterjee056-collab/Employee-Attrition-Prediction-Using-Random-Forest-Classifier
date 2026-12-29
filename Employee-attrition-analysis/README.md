@@ -1,4 +1,4 @@
-<h1 align="center">Team Analytics Avengers</h1>
+<h1 align="center"></h1>
 
 # Uncovering Academic Profiles via Dimensionality Reduction
 
